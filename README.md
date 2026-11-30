@@ -40,3 +40,4 @@ Der Fortschritt wird gespeichert, wenn du ein Level abschließt; benutze **Conti
 - Füge diesen Ordner im Unity Hub hinzu und öffne `Assets/Scenes/MainMenu.unity`.
 
 Die Skripte befinden sich in `Assets/Scripts` und haben Kommentare, die erklären, wie sie funktionieren.
+Oder direkt das Spiel von der Zip Datei extrahieren und auf The Legend Of Dungo 2 mal schnell drücken.
